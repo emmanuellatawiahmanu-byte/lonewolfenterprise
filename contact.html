@@ -71,6 +71,19 @@
   textarea { height:120px; resize:vertical; }
   button { width:100%; background:#000; color:#fff; border:none; padding:15px; margin-top:20px; font-weight:bold; letter-spacing:1px; cursor:pointer; border-radius:6px; }
   button:hover { background:#333; }
+  .navbar { display:flex; justify-content:space-between; align-items:center; width:100%; }
+.brand { display:flex; align-items:center; gap:12px; text-decoration:none; }
+.brand img { width:50px; height:50px; object-fit:contain; }
+.brand span { font-size:24px; font-weight:800; letter-spacing:2px; color:#000; }
+.nav-links { display:flex; gap:30px; list-style:none; }
+.nav-links a { text-decoration:none; color:#000; font-weight:600; font-size:16px; }
+.menu-toggle { display:none; font-size:28px; background:none; border:none; cursor:pointer; width:auto; padding:0; }
+
+@media (max-width: 768px) {
+  .menu-toggle { display:block; }
+  .nav-links { display:none; position:absolute; top:90px; right:8%; background:white; flex-direction:column; padding:20px; box-shadow:0 5px 20px rgba(0,0,0,0.1); border-radius:10px; }
+  .nav-links.show { display:flex; }
+}
 </style>
 </head>
 <body>
@@ -165,5 +178,10 @@ document.getElementById('enquiryForm').addEventListener('submit', function(e) {
   alert("Opening WhatsApp... Press SEND to send your enquiry!");
 });
  <script src="script.js"></script>
+  <script>
+document.getElementById('menuToggle').addEventListener('click', function() {
+  document.getElementById('navLinks').classList.toggle('show');
+});
+</script>
 </body>
 </html>
