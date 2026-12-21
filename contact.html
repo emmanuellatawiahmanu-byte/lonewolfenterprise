@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LONEWOLF ENTERPRISE | Contact</title>
+<style>header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: white; /* same yellow as products page */
+}
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo-area img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+.logo-area h1 {
+  font-size: 24px;
+  font-weight: 800; /* THIS makes it BOLD like products page */
+  letter-spacing: 2px;
+  color: #000;
+}
+    * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+  body { background:#fff; color:#111; }
+  header { display:flex; justify-content:space-between; align-items:center; padding:20px 8%; }
+  header h1 { font-size:22px; letter-spacing:2px; }
+  nav a { margin-left:25px; text-decoration:none; color:#111; font-weight:600; }
+
+  /* NEW - TOP PART LIKE TEE TECHNOLOGIES */
+.hero {
+  background: #1A1A1A;
+  text-align: center;
+  padding: 100px 50px;
+  margin: 0;
+  width: 100%;
+}
+.hero small {
+  color: #fff;
+  letter-spacing: 4px;
+  font-weight: 700;
+  font-size: 14px;
+}
+.hero h2 {
+  color: #fff;
+  font-size: 54px;
+  font-weight: 800;
+  margin: 18px 0 15px;
+}
+.hero p {
+  color: #fff;
+  font-size: 18px;
+}
+  .container { display:flex; gap:60px; padding:40px 8%; flex-wrap:wrap; }
+  .left { flex:1; min-width:280px; }
+  .left h2 { font-size:36px; margin-bottom:15px; }
+  .left p { color:#555; line-height:1.6; margin-bottom:30px; }
+  .contact-item { margin-bottom:25px; }
+  .contact-item strong { display:block; margin-bottom:5px; }
+  .contact-item a { color:#4a00e0; text-decoration:none; font-weight:600; }
+  .right { flex:1; min-width:300px; background:#f9f9f9; padding:30px; border-radius:10px; }
+  .right h2 { font-size:30px; margin-bottom:20px; }
+  label { display:block; font-weight:bold; margin:15px 0 8px; font-size:14px; }
+  input, textarea { width:100%; padding:12px; border:1px solid #ddd; border-radius:6px; font-size:15px; }
+  textarea { height:120px; resize:vertical; }
+  button { width:100%; background:#000; color:#fff; border:none; padding:15px; margin-top:20px; font-weight:bold; letter-spacing:1px; cursor:pointer; border-radius:6px; }
+  button:hover { background:#333; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo-area">
+    <img src="lonewolflogo.jpeg" alt="Lonewolf Logo">
+    <h1>LONEWOLF</h1>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<!-- TOP SECTION YOU JUST SENT -->
+<div class="hero">
+  <small>WE'RE HERE TO HELP</small>
+  <h2>CONTACT US</h2>
+  <p>Ask about availability, prices, delivery or anything else.</p>
+</div>
+
+<div class="container">
+  <!-- LEFT SIDE -->
+  <div class="left">
+    <h2>Get in touch</h2>
+    <p>Thank you for your interest in LONEWOLF ENTERPRISE. Contact us with your questions, product enquiries and suggestions.</p>
+
+    <div class="contact-item">
+      <strong>📧 Email</strong>
+      <a href="mailto:emmanuellatawiahmanu@gmail.com">emmanuellatawiahmanu@gmail.com</a>
+    </div>
+
+    <div class="contact-item">
+      <strong>📞 Phone / WhatsApp</strong>
+      <a href="https://wa.me/+233597467581">+233 59 746 7581</a>
+    </div>
+
+    <div class="contact-item">
+      <strong>📍 Location</strong>
+      <a href="#">KUMASI - TECH JUNCTION</a>
+    </div>
+
+    <div class="contact-item">
+      <strong>👕 Products</strong>
+      <p>Shirts and Hoodies</p>
+    </div>
+  </div>
+
+  <!-- RIGHT SIDE - FORM THAT EMAILS YOU -->
+  <div class="right">
+    <h2>Send an enquiry</h2>
+    <form action="https://formsubmit.co/YOUR-EMAIL@gmail.com" method="POST">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="New Enquiry from LONEWOLF Website!">
+
+      <label>Your name</label>
+      <input type="text" name="name" placeholder="Enter your name" required>
+
+      <label>Email address</label>
+      <input type="email" name="email" placeholder="you@example.com" required>
+
+      <label>What are you enquiring about?</label>
+      <input type="text" name="product" placeholder="e.g. Hoodie availability">
+
+      <label>Message</label>
+      <textarea name="message" placeholder="Write your message..." required></textarea>
+
+      <button type="submit">SEND ENQUIRY</button>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>
