@@ -316,20 +316,22 @@ header { padding: 14px 5% !important; }
 <script>
 document.getElementById('enquiryForm').addEventListener('submit', function(e) {
   e.preventDefault();
-  const inputs = document.querySelectorAll('#enquiryForm input');
-  const name = inputs[0]?.value || '';
-  const email = inputs[1]?.value || '';
-  const subject = inputs[2]?.value || '';
-  const message = document.querySelector('#enquiryForm textarea')?.value || '';
 
-  // PUT YOUR WHATSAPP NUMBER HERE
-  const myNumber = "+233200573947";
+  const form = new FormData(this);
+  const name = form.get('name') || '';
+  const email = form.get('email') || '';
+  const subject = form.get('product') || form.get('subject') || '';
+  const message = form.get('message') || '';
+
+  const myNumber = "233200573947";
 
   const text = `Hello Lonewolf! New Enquiry:%0A%0AName: ${name}%0AEmail: ${email}%0AAbout: ${subject}%0AMessage: ${message}`;
+
   window.open(`https://wa.me/${myNumber}?text=${text}`, '_blank');
   alert("Opening WhatsApp... Press SEND to send your enquiry!");
 });
- <script src="script.js"></script>
+</script>
+  <script src="script.js"></script>
   <script>
 document.getElementById('menuToggle').addEventListener('click', function() {
   document.getElementById('navLinks').classList.toggle('show');
