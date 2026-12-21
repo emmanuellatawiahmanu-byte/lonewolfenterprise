@@ -521,3 +521,37 @@ footer {
     font-size: 15px !important;
   }
 }
+/* FULL IMAGE + TAP TO VIEW */
+.product-card img {
+  width: 100% !important;
+  height: auto !important;
+  object-fit: contain !important;
+  background: #f2f2f2;
+  border-radius: 18px;
+  cursor: zoom-in;
+  display: block;
+}
+
+#lightbox {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.9);
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+}
+#lightbox img {
+  max-width: 95%;
+  max-height: 90%;
+  border-radius: 15px;
+}
+
+@media (max-width: 600px) {
+  .product-grid {
+    grid-template-columns: 1fr !important;
+    gap: 25px !important;
+    padding: 15px !important;
+  }
+}
