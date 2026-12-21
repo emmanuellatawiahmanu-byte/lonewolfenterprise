@@ -506,7 +506,7 @@ footer {
   }
 
   .product img, .card img {
-    width: 30% !important;
+    width: 100% !important;
     height: auto !important;
     object-fit: cover;
     border-radius: 18px;
