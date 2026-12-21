@@ -84,6 +84,23 @@
   .nav-links { display:none; position:absolute; top:90px; right:8%; background:white; flex-direction:column; padding:20px; box-shadow:0 5px 20px rgba(0,0,0,0.1); border-radius:10px; }
   .nav-links.show { display:flex; }
 }
+/* FORCE HAMBURGER TO SHOW ON PHONE */
+.menu-toggle {
+  display: block !important;
+  font-size: 30px !important;
+  color: #000 !important;
+  background: none !important;
+  border: none !important;
+  cursor: pointer !important;
+  width: auto !important;
+  padding: 0 !important;
+}
+.navbar { position: relative; }
+
+@media (min-width: 769px) {
+  .menu-toggle { display: none !important; }
+  .nav-links { display: flex !important; }
+}
 </style>
 </head>
 <body>
