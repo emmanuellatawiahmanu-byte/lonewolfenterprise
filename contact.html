@@ -218,6 +218,24 @@ header { padding: 14px 5% !important; }
 .nav-links { gap: 0 !important; justify-content: center !important; }
 .nav-links li { padding: 0 12px !important; margin: 0 !important; }
 .nav-links a { font-size: 14px !important; font-weight: 600 !important; }
+  /* PHONE MENU - Spaced like other pages */
+@media (max-width: 768px) {
+  .nav-links li {
+    padding: 18px 0 !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+  .nav-links a {
+    font-size: 18px !important;
+    font-weight: 700 !important;
+  }
+}
+
+/* LAPTOP MENU - Tight like other pages */
+@media (min-width: 769px) {
+  .nav-links li { padding: 0 12px !important; }
+  .nav-links a { font-size: 14px !important; }
+}
 </style>
 </head>
 <body>
