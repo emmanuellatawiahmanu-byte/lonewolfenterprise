@@ -124,10 +124,8 @@
   <!-- RIGHT SIDE - FORM THAT EMAILS YOU -->
   <div class="right">
     <h2>Send an enquiry</h2>
-    <form action="https://formsubmit.co/kwesimanuel16@gmail.com" method="POST">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_subject" value="New Enquiry from LONEWOLF Website!">
-
+    <form id="enquiryForm">
+     
       <label>Your name</label>
       <input type="text" name="name" placeholder="Enter your name" required>
 
@@ -144,6 +142,22 @@
     </form>
   </div>
 </div>
+<script>
+document.getElementById('enquiryForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const inputs = document.querySelectorAll('#enquiryForm input');
+  const name = inputs[0]?.value || '';
+  const email = inputs[1]?.value || '';
+  const subject = inputs[2]?.value || '';
+  const message = document.querySelector('#enquiryForm textarea')?.value || '';
 
+  // PUT YOUR WHATSAPP NUMBER HERE
+  const myNumber = "233000000000";
+
+  const text = `Hello Lonewolf! New Enquiry:%0A%0AName: ${name}%0AEmail: ${email}%0AAbout: ${subject}%0AMessage: ${message}`;
+  window.open(`https://wa.me/${myNumber}?text=${text}`, '_blank');
+  alert("Opening WhatsApp... Press SEND to send your enquiry!");
+});
+</script>
 </body>
 </html>
