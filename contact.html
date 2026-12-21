@@ -136,6 +136,28 @@
   .nav-links { display: flex !important; position: static !important; flex-direction: row !important; width: auto !important; box-shadow: none !important; padding: 0 !important; }
   .nav-links li { width: auto !important; border-bottom: none !important; padding: 0 15px !important; }
 }
+/* MATCH OTHER PAGES EXACTLY - Full width menu, sharp corners */
+header { position: relative !important; }
+
+.menu-toggle {
+  border-radius: 0 !important;
+}
+
+.nav-links {
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  width: 100vw !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  border-bottom: 1px solid #eee !important;
+  padding: 0 !important;
+}
+
+.nav-links li {
+  border-radius: 0 !important;
+  padding: 18px 0 !important;
+}
 </style>
 </head>
 <body>
